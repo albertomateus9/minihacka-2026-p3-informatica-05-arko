@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arko | MiniHacka P3 Informática</title>
+    <meta name="description" content="Um site para visualizar disponibilidade e solicitar salas, quadras, auditórios e laboratórios, com etapa de autorização pela coordenação." />
+    <meta name="theme-color" content="#145c9e" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="--primary: #145c9e; --secondary: #17a673; --accent: #f2c94c;">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Arko">
+        <span class="brand-mark">05</span>
+        <span>Arko</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#previa">Prévia</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <h1>Arko</h1>
+          <p class="tagline">Agendamento de espaços escolares sem conflito de horário.</p>
+          <p>Um site para visualizar disponibilidade e solicitar salas, quadras, auditórios e laboratórios, com etapa de autorização pela coordenação.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#previa">Agendar espaço</a>
+            <a class="button button-secondary" href="#equipe">Conhecer equipe</a>
+          </div>
+          <ol class="step-list" aria-label="Fluxo principal">
+            <li>Ver calendário</li><li>Solicitar local</li><li>Aguardar autorização</li>
+          </ol>
+        </div>
+        <div class="hero-media" aria-label="Visual do projeto">
+          <img src="assets/visual.svg" alt="Prévia visual do site Arko" />
+        </div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="section-heading">
+          <span>Projeto da equipe 05</span>
+          <h2>Exemplos para reservar espaços da escola sem choque de horário.</h2>
+        </div>
+        <div class="feature-grid">
+          
+        <article class="feature-card">
+          <span class="feature-index">01</span>
+          <h3>Calendário de espaços</h3>
+          <p>Professores visualizam horários livres antes de solicitar o ambiente.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02</span>
+          <h3>Solicitação guiada</h3>
+          <p>Dia, horário e local ficam registrados de forma clara.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03</span>
+          <h3>Autorização</h3>
+          <p>A coordenação aprova os pedidos dentro do próprio site.</p>
+        </article>
+        </div>
+      </section>
+
+      <section class="section examples-section" id="exemplos">
+        <div class="section-heading">
+          <span>Exemplos de uso</span>
+          <h2>Dados fictícios para mostrar como a ideia funcionaria.</h2>
+        </div>
+        <div class="examples-grid">
+          
+        <article class="example-card">
+          <h3>Calendário da quadra</h3>
+          <p>Professor consulta sexta-feira à tarde e vê horários livres antes de pedir reserva.</p>
+        </article>
+        <article class="example-card">
+          <h3>Pedido de laboratório</h3>
+          <p>A solicitação registra turma, horário, sala e justificativa pedagógica.</p>
+        </article>
+        <article class="example-card">
+          <h3>Aprovação da coordenação</h3>
+          <p>Pedidos pendentes ficam visíveis para aprovação ou ajuste.</p>
+        </article>
+        </div>
+      </section>
+
+      <section class="section preview-section" id="previa">
+        <div class="preview-copy">
+          <span>Prévia interativa</span>
+          <h2>Troque o cenário e veja um exemplo da proposta.</h2>
+          <p data-demo-summary>Reserva fictícia para aula prática de cabeamento e testes de conectividade.</p>
+          <div class="chip-row" aria-label="Opções da prévia">
+            
+          <button class="chip is-active" type="button" data-scenario-title="Lab. Redes - terça 10h" data-scenario-summary="Reserva fictícia para aula prática de cabeamento e testes de conectividade." data-scenario-meta="Status: aguardando autorização" data-scenario-detail="A coordenação vê turma, responsável e justificativa antes de aprovar o uso do laboratório.">Laboratório</button>
+          <button class="chip" type="button" data-scenario-title="Quadra - sexta 15h" data-scenario-summary="Horário disponível para atividade esportiva da turma." data-scenario-meta="Status: livre para solicitação" data-scenario-detail="O calendário evita conflito mostrando que não existe outra reserva no mesmo intervalo.">Quadra</button>
+          <button class="chip" type="button" data-scenario-title="Auditório - quarta 8h" data-scenario-summary="Uso solicitado para apresentação de projetos estudantis." data-scenario-meta="Status: precisa de aprovação" data-scenario-detail="O pedido fica visível para professores e coordenação, reduzindo desencontro de informações.">Auditório</button>
+          </div>
+          <article class="demo-panel" aria-live="polite">
+            <span data-demo-meta>Status: aguardando autorização</span>
+            <strong data-demo-title>Lab. Redes - terça 10h</strong>
+            <p data-demo-detail>A coordenação vê turma, responsável e justificativa antes de aprovar o uso do laboratório.</p>
+          </article>
+          <button class="button button-primary" type="button" data-demo-action>Agendar espaço</button>
+          <p class="counter" data-counter>Interações nesta visita: 0</p>
+        </div>
+        <div class="metric-grid">
+          
+          <article class="metric-card">
+            <span>Disponíveis</span>
+            <strong>12 horários</strong>
+            <p>Espaços livres esta semana.</p>
+          </article>
+          <article class="metric-card">
+            <span>Pendentes</span>
+            <strong>3 pedidos</strong>
+            <p>Aguardando coordenação.</p>
+          </article>
+          <article class="metric-card">
+            <span>Confirmados</span>
+            <strong>8 reservas</strong>
+            <p>Sem conflito no calendário.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section team-section" id="equipe">
+        <div class="section-heading">
+          <span>Integrantes</span>
+          <h2>Funções da equipe no desenvolvimento.</h2>
+        </div>
+        <div class="team-grid">
+          
+        <article class="member-card">
+          <span>Gerente de Ideias</span>
+          <strong>Anna Sophia Frade</strong>
+        </article>
+        <article class="member-card">
+          <span>Designer</span>
+          <strong>Não informado no PDF</strong>
+        </article>
+        <article class="member-card">
+          <span>Construtor(a) HTML</span>
+          <strong>Luke Oliveira</strong>
+        </article>
+        <article class="member-card">
+          <span>Estilista CSS</span>
+          <strong>Maria Clara Santos</strong>
+        </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>MiniHacka 2026-1 - 3º período de Informática (Integrado).</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
